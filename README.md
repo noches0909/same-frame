@@ -8,5 +8,5 @@
 
 ## [1.Svelte And Solid](svelte-and-solid/README.md)
 
-**无虚拟 DOM** 的 JS 新秀、更快的性能。
-遵循流行前端的相关理念，Svelte 更像 Vue，Solid 更像 React
+Svelte 和 Solid 都是**无虚拟 DOM**的前端框架，目标是减少传统虚拟 DOM 的 diff 和重渲染开销。
+Svelte 通过编译器和单文件组件提供接近 Vue 的写法，Solid 则保留 JSX 和函数组件体验，更像 React，但依靠细粒度响应式直接更新 DOM。
